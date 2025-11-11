@@ -32,6 +32,7 @@ ALLOWED_HOSTS = ['ae93f46b3ab24dbf955e4b2efc138856.vfs.cloud9.us-east-1.amazonaw
 
 INSTALLED_APPS = [
     'movie.apps.MovieConfig',
+    'users.apps.UsersConfig',
     'django.contrib.admin',
     'django.contrib.auth',
     'django.contrib.contenttypes',
@@ -55,7 +56,7 @@ ROOT_URLCONF = 'demoproject1.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [os.path.join(BASE_DIR, 'templates')],  # looks here for base.html,
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
@@ -119,3 +120,13 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/2.1/howto/static-files/
 
 STATIC_URL = '/static/'
+
+# Redirect to home after login
+LOGIN_REDIRECT_URL = '/'
+
+# Redirect to sign-in if not authenticated
+LOGIN_URL = '/signin/'
+
+# Redirect after logout
+LOGOUT_REDIRECT_URL = '/'
+
