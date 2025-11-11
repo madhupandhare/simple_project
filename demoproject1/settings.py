@@ -25,7 +25,7 @@ SECRET_KEY = '1q065&=i5w8(3qe3!5h-e)b0&5^hyo9@y67#=&me137j29q&=t'
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['ae93f46b3ab24dbf955e4b2efc138856.vfs.cloud9.us-east-1.amazonaws.com']
+ALLOWED_HOSTS = ['Simpleproject-env.eba-a48teidt.us-east-1.elasticbeanstalk.com']
 
 
 # Application definition
